@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <title>💘 მარიამ 💘</title>
 <style>
-  /* დინამიკური ფონები */
   body {
     margin: 0;
     height: 100vh;
@@ -13,7 +12,7 @@
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    background: linear-gradient(120deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+    background: linear-gradient(120deg, #ffe0e6, #fff0f5, #e0f7fa, #fef9e7);
     background-size: 400% 400%;
     animation: gradientBG 20s ease infinite;
   }
@@ -25,18 +24,18 @@
   }
 
   .card {
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.18);
     padding: 50px 60px;
     border-radius: 35px;
     text-align: center;
-    color: white;
+    color: #333;
     backdrop-filter: blur(15px);
-    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
     animation: fadeIn 2s ease;
     z-index: 2;
   }
 
-  h1 { font-size: 42px; margin-bottom: 15px; }
+  h1 { font-size: 42px; margin-bottom: 15px; color: #ff6f91; }
   p { font-size: 24px; margin-bottom: 30px; }
 
   .buttons { display: flex; justify-content: center; gap: 25px; }
@@ -50,15 +49,15 @@
   }
 
   #yes {
-    background: #ff3366;
+    background: #ff99aa;
     color: white;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
   }
   #yes:hover { transform: scale(1.15); }
 
   #no {
     background: white;
-    color: #ff3366;
+    color: #ff99aa;
     position: relative;
   }
 
@@ -67,6 +66,7 @@
     font-size: 26px;
     display: none;
     animation: fadeIn 1s ease;
+    color: #ff3366;
   }
 
   .heart, .star {
@@ -77,8 +77,8 @@
     pointer-events: none;
   }
 
-  .heart { color: #ff3366; }
-  .star { color: #fff; }
+  .heart { color: #ff6f91; }
+  .star { color: #ffdab9; }
 
   @keyframes float {
     from { transform: translateY(0) scale(0.6); opacity: 0; }
@@ -103,8 +103,7 @@
   </div>
 
   <div class="message" id="message">
-    💘 ჩემო გულო, მადლობა მარიამ…<br>
-    შენი ღიმილი ჩემი ცხოვრების სინათლეა ❤️
+    💘 ჩემო გულო, შენ ხარ ჩემი ყველაზე ლამაზი არჩევანი ❤️
   </div>
 </div>
 
